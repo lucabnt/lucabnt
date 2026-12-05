@@ -34,7 +34,7 @@ incremental tests from FIT/CSV or by hand, lactate, sprint and Wingate, training
 growth and maturation. It works offline first, with one local archive per club and optional
 encrypted sharing between coaches. Windows and Android, Italian and English.
 
-It is a first alpha (0.10.0-alpha.1), so keep a backup.
+It is a first alpha, so keep a backup.
 The shared UI kit and Python runtime live in [cycling-suite-common](https://github.com/lucabnt/cycling-suite-common),
 which also serves club apps that are not public yet.
 
@@ -51,6 +51,19 @@ Mixed models, a specification curve, equivalence tests and a Bayesian check, eve
 number traceable to a script.
 
 [Write-up](https://lucabontempi.com/blog/reopening-my-thesis) · [Original, 2023](https://github.com/lucabnt/mobile-app-download-determinants)
+
+
+### House hunting from email alerts
+
+**[agente-trova-casa](https://github.com/lucabnt/agente-trova-casa)** · Python
+
+An agent that follows a house search in Italy through the email alerts of the property
+portals, read from Gmail without scraping. It merges duplicate listings, keeps the price
+history and scores each home against your own criteria, then an AI agent writes reports
+and drafts that you send yourself. It runs on GitHub Actions in your private copy, with
+optional Telegram notifications. Documentation is in Italian.
+
+[Setup guide](https://github.com/lucabnt/agente-trova-casa/blob/main/docs/guida-configurazione.md)
 
 
 ### Waking a PC from my phone
